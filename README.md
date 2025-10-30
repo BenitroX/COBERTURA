@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistema de Validación de Cobertura - Movistar
 
 ## Descripción
@@ -67,3 +68,6 @@ COBERETURA/
 - Los datos se almacenan en `data/submissions.json`
 - El servidor crea automáticamente la carpeta `data` si no existe
 - Las ubicaciones de Perú están precargadas en `peru_ubicaciones.json`
+=======
+# COBERTURA
+>>>>>>> 9f5639531037aa47929b9ea56f7e41a658828530
